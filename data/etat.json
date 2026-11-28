@@ -857,8 +857,14 @@
       "slug": "coiffeuse-en-velours-5",
       "date": "2026-11-27",
       "mots": 2987
+    },
+    {
+      "id": "amenagement-velours",
+      "slug": "coiffeuse-en-velours-6",
+      "date": "2026-11-28",
+      "mots": 3283
     }
   ],
-  "compteur": 143,
-  "derniere_publication": "2026-11-27"
+  "compteur": 144,
+  "derniere_publication": "2026-11-28"
 }
