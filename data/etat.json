@@ -863,8 +863,14 @@
       "slug": "coiffeuse-en-velours-6",
       "date": "2026-11-28",
       "mots": 3283
+    },
+    {
+      "id": "comparatif-grand-miroir",
+      "slug": "coiffeuse-avec-grand-miroir",
+      "date": "2026-11-29",
+      "mots": 3357
     }
   ],
-  "compteur": 144,
-  "derniere_publication": "2026-11-28"
+  "compteur": 145,
+  "derniere_publication": "2026-11-29"
 }
