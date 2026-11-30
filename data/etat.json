@@ -869,8 +869,14 @@
       "slug": "coiffeuse-avec-grand-miroir",
       "date": "2026-11-29",
       "mots": 3357
+    },
+    {
+      "id": "guide-d-achat-grand-miroir",
+      "slug": "coiffeuse-avec-grand-miroir-2",
+      "date": "2026-11-30",
+      "mots": 3259
     }
   ],
-  "compteur": 145,
-  "derniere_publication": "2026-11-29"
+  "compteur": 146,
+  "derniere_publication": "2026-11-30"
 }
