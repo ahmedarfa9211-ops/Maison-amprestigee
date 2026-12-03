@@ -881,8 +881,14 @@
       "slug": "coiffeuse-avec-grand-miroir-3",
       "date": "2026-12-02",
       "mots": 3261
+    },
+    {
+      "id": "guide-complet-grand-miroir",
+      "slug": "coiffeuse-avec-grand-miroir-4",
+      "date": "2026-12-03",
+      "mots": 3238
     }
   ],
-  "compteur": 147,
-  "derniere_publication": "2026-12-02"
+  "compteur": 148,
+  "derniere_publication": "2026-12-03"
 }
