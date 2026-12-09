@@ -917,8 +917,14 @@
       "slug": "coiffeuse-a-miroir-relevable-3",
       "date": "2026-12-08",
       "mots": 3061
+    },
+    {
+      "id": "guide-complet-miroir-relevable",
+      "slug": "coiffeuse-a-miroir-relevable-4",
+      "date": "2026-12-09",
+      "mots": 2972
     }
   ],
-  "compteur": 153,
-  "derniere_publication": "2026-12-08"
+  "compteur": 154,
+  "derniere_publication": "2026-12-09"
 }
