@@ -935,8 +935,14 @@
       "slug": "coiffeuse-a-miroir-relevable-6",
       "date": "2026-12-11",
       "mots": 2972
+    },
+    {
+      "id": "comparatif-penderie",
+      "slug": "coiffeuse-avec-penderie",
+      "date": "2026-12-12",
+      "mots": 3140
     }
   ],
-  "compteur": 156,
-  "derniere_publication": "2026-12-11"
+  "compteur": 157,
+  "derniere_publication": "2026-12-12"
 }
