@@ -941,8 +941,14 @@
       "slug": "coiffeuse-avec-penderie",
       "date": "2026-12-12",
       "mots": 3140
+    },
+    {
+      "id": "guide-d-achat-penderie",
+      "slug": "coiffeuse-avec-penderie-2",
+      "date": "2026-12-13",
+      "mots": 3020
     }
   ],
-  "compteur": 157,
-  "derniere_publication": "2026-12-12"
+  "compteur": 158,
+  "derniere_publication": "2026-12-13"
 }
