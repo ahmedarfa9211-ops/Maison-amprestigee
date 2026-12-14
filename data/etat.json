@@ -947,8 +947,14 @@
       "slug": "coiffeuse-avec-penderie-2",
       "date": "2026-12-13",
       "mots": 3020
+    },
+    {
+      "id": "top-penderie",
+      "slug": "coiffeuse-avec-penderie-3",
+      "date": "2026-12-15",
+      "mots": 3140
     }
   ],
-  "compteur": 158,
-  "derniere_publication": "2026-12-13"
+  "compteur": 159,
+  "derniere_publication": "2026-12-15"
 }
