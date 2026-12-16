@@ -959,8 +959,14 @@
       "slug": "coiffeuse-avec-penderie-4",
       "date": "2026-12-16",
       "mots": 3313
+    },
+    {
+      "id": "choisir-penderie",
+      "slug": "coiffeuse-avec-penderie-5",
+      "date": "2026-12-16",
+      "mots": 3229
     }
   ],
-  "compteur": 160,
+  "compteur": 161,
   "derniere_publication": "2026-12-16"
 }
