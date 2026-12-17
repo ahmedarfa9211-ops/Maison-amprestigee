@@ -965,8 +965,14 @@
       "slug": "coiffeuse-avec-penderie-5",
       "date": "2026-12-16",
       "mots": 3229
+    },
+    {
+      "id": "amenagement-penderie",
+      "slug": "coiffeuse-avec-penderie-6",
+      "date": "2026-12-17",
+      "mots": 3155
     }
   ],
-  "compteur": 161,
-  "derniere_publication": "2026-12-16"
+  "compteur": 162,
+  "derniere_publication": "2026-12-17"
 }
