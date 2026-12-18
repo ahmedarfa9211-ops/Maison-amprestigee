@@ -971,8 +971,14 @@
       "slug": "coiffeuse-avec-penderie-6",
       "date": "2026-12-17",
       "mots": 3155
+    },
+    {
+      "id": "comparatif-etroite",
+      "slug": "coiffeuse-etroite",
+      "date": "2026-12-18",
+      "mots": 2987
     }
   ],
-  "compteur": 162,
-  "derniere_publication": "2026-12-17"
+  "compteur": 163,
+  "derniere_publication": "2026-12-18"
 }
