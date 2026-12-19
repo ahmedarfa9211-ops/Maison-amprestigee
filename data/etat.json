@@ -977,8 +977,14 @@
       "slug": "coiffeuse-etroite",
       "date": "2026-12-18",
       "mots": 2987
+    },
+    {
+      "id": "guide-d-achat-etroite",
+      "slug": "coiffeuse-etroite-2",
+      "date": "2026-12-19",
+      "mots": 3113
     }
   ],
-  "compteur": 163,
-  "derniere_publication": "2026-12-18"
+  "compteur": 164,
+  "derniere_publication": "2026-12-19"
 }
