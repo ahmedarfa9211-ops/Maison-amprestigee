@@ -983,8 +983,14 @@
       "slug": "coiffeuse-etroite-2",
       "date": "2026-12-19",
       "mots": 3113
+    },
+    {
+      "id": "top-etroite",
+      "slug": "coiffeuse-etroite-3",
+      "date": "2026-12-20",
+      "mots": 3018
     }
   ],
-  "compteur": 164,
-  "derniere_publication": "2026-12-19"
+  "compteur": 165,
+  "derniere_publication": "2026-12-20"
 }
