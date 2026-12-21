@@ -989,8 +989,14 @@
       "slug": "coiffeuse-etroite-3",
       "date": "2026-12-20",
       "mots": 3018
+    },
+    {
+      "id": "guide-complet-etroite",
+      "slug": "coiffeuse-etroite-4",
+      "date": "2026-12-21",
+      "mots": 3046
     }
   ],
-  "compteur": 165,
-  "derniere_publication": "2026-12-20"
+  "compteur": 166,
+  "derniere_publication": "2026-12-21"
 }
