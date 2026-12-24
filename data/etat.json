@@ -1007,8 +1007,14 @@
       "slug": "coiffeuse-etroite-6",
       "date": "2026-12-23",
       "mots": 2983
+    },
+    {
+      "id": "comparatif-design",
+      "slug": "coiffeuse-design",
+      "date": "2026-12-24",
+      "mots": 3170
     }
   ],
-  "compteur": 168,
-  "derniere_publication": "2026-12-23"
+  "compteur": 169,
+  "derniere_publication": "2026-12-24"
 }
