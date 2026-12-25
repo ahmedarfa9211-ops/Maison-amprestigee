@@ -1013,8 +1013,14 @@
       "slug": "coiffeuse-design",
       "date": "2026-12-24",
       "mots": 3170
+    },
+    {
+      "id": "guide-d-achat-design",
+      "slug": "coiffeuse-design-2",
+      "date": "2026-12-25",
+      "mots": 3238
     }
   ],
-  "compteur": 169,
-  "derniere_publication": "2026-12-24"
+  "compteur": 170,
+  "derniere_publication": "2026-12-25"
 }
